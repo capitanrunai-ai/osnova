@@ -40,7 +40,7 @@ export const base = {
       "Landingpages, Unternehmenswebsites, Web-Applikationen, interne Tools, MVPs und individuelle Software."
     ],
     "performance": [
-      "Online-Marketing — OSNOVA",
+      "Google-Ads-Agentur & Paid Social — OSNOVA",
       "Google Ads, Meta Ads, TikTok Ads, Analytics und präzises Tracking als ein Performance-System."
     ]
   },
@@ -344,8 +344,8 @@ export const base = {
   },
   "performance": {
     "label": "03 / ONLINE-MARKETING",
-    "title": "Nachfrage wird",
-    "titleAccent": "zu einem steuerbaren System.",
+    "title": "Performance-Marketing ",
+    "titleAccent": "für Suche und Social Ads",
     "intro": "Der Kanal folgt der Aufgabe, dem Reifegrad der Nachfrage und der Produktökonomie. Messbarkeit wird vor der Skalierung entwickelt.",
     "selector": "SIGNAL AUSWÄHLEN",
     "capabilitiesLabel": "WAS WIR SKALIEREN",
@@ -496,18 +496,18 @@ export const visibility = {
       "Sechs Bereiche für Prozesse, digitale Produkte und Unternehmenswachstum."
     ],
     "seo": [
-      "SEO — OSNOVA",
+      "SEO-Agentur für Unternehmen — OSNOVA",
       "Damit Ihr Unternehmen gefunden wird, wenn Menschen bereits nach Ihrem Angebot suchen."
     ],
     "ai-visibility": [
-      "AI Visibility — OSNOVA",
+      "GEO-Agentur für KI-Sichtbarkeit — OSNOVA",
       "Damit Unternehmen, Leistungen und Expertise in der AI-gestützten Suche verständlich dargestellt sind."
     ]
   },
   "seo": {
     "label": "04 / SEO",
-    "title": "In der Suche erscheinen,",
-    "titleAccent": "wenn man Sie braucht.",
+    "title": "Such\u00ADmaschinen\u00ADoptimierung ",
+    "titleAccent": "für Unternehmen",
     "intro": "SEO macht Ihr Unternehmen bei Google und anderen Suchmaschinen sichtbar, wenn Menschen bereits nach Ihren Produkten oder Leistungen suchen.",
     "heroLabel": "VON DER SUCHE ZUM KONTAKT",
     "heroSteps": [
@@ -633,8 +633,8 @@ export const visibility = {
   },
   "aiVisibility": {
     "label": "05 / AI VISIBILITY",
-    "title": "Verstanden werden,",
-    "titleAccent": "wenn AI antwortet.",
+    "title": "Sichtbarkeit in ChatGPT ",
+    "titleAccent": "und KI-Suche",
     "intro": "Menschen fragen AI bereits, welches Unternehmen passt und wie sich ein Problem lösen lässt. Wir stellen Ihr Unternehmen in dieser neuen Suchumgebung klar dar.",
     "heroLabel": "AI-GESTÜTZTE SUCHE",
     "question": "Welches Unternehmen passt am besten zu meiner Aufgabe?",
@@ -747,12 +747,12 @@ export const visibility = {
 
 export const email = {
   "meta": [
-    "Email Deliverability — OSNOVA",
+    "E-Mail-Zustellbarkeit & DMARC-Service — OSNOVA",
     "Damit Ihre E-Mails Kunden erreichen. Wir finden Ursachen für Spam-Probleme, korrigieren Einstellungen und prüfen das Ergebnis."
   ],
   "label": "06 / EMAIL DELIVERABILITY",
-  "title": "E-Mails kommen nicht an?",
-  "titleAccent": "Wir prüfen die Ursachen.",
+  "title": "E-Mail-Zustellbarkeit ",
+  "titleAccent": "verbessern",
   "intro": "Wir analysieren Zustellprobleme in Google Workspace / Gmail und Microsoft 365 / Outlook. Wir prüfen Ihre Domain und Versandkonfiguration, stimmen Korrekturen ab und prüfen anschließend erneut.",
   "scopeTitle": "Unsere wichtigsten Systeme",
   "visual": {

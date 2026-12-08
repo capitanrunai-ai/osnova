@@ -142,7 +142,7 @@ try {
             for (const term of ['Dentistry', 'Telegram', 'API']) assert.ok(text.includes(term), `${path}: missing ${term}`)
             assert.ok(!/mockup|capability demo|ROI|ROAS/.test(text), `${path}: unsupported positioning`)
             const audio = await page.$eval('audio', node => ({ source: new URL(node.currentSrc).pathname, duration: node.duration }))
-            assert.equal(audio.source, '/assets/cases/primer.mp3')
+            assert.equal(audio.source, '/assets/cases/alex-voice-operator.mp3')
             assert.ok(Math.abs(audio.duration - 249.754) < .1, `${path}: audio metadata`)
           }
           if (item.screenshots && width === 390) {

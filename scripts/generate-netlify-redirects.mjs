@@ -1,6 +1,7 @@
 import { writeFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 
+import { dentistryCase } from '../src/data/dentistryCase.js'
 import { buildRoutes, languageCodes } from './site-routes.mjs'
 
 const root = resolve(import.meta.dirname, '..')
@@ -12,6 +13,7 @@ const lines = [
   // file unless the rule is forced — so without "!" this redirect never fires
   // and crawlers get the empty JS-only shell directly with a 200.
   '/ /en/ 302!',
+  `/assets/cases/primer.mp3 ${dentistryCase.audio} 301`,
 ]
 
 // No per-route trailing-slash / index.html canonicalization rules here:

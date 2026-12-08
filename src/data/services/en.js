@@ -40,7 +40,7 @@ export const base = {
       "Landing pages, corporate websites, web applications, internal tools, MVPs and custom software."
     ],
     "performance": [
-      "Performance Marketing — OSNOVA",
+      "PPC Agency for Paid Search and Social — OSNOVA",
       "Google Ads, Meta Ads, TikTok Ads, analytics and accurate tracking as one performance system."
     ]
   },
@@ -344,8 +344,8 @@ export const base = {
   },
   "performance": {
     "label": "03 / PERFORMANCE MARKETING",
-    "title": "Demand becomes",
-    "titleAccent": "a manageable system.",
+    "title": "Performance Marketing ",
+    "titleAccent": "Agency",
     "intro": "The channel follows the problem, demand maturity and product economics. Accurate measurement is designed before scale.",
     "selector": "SELECT A SIGNAL",
     "capabilitiesLabel": "WHAT WE SCALE",
@@ -496,18 +496,18 @@ export const visibility = {
       "Six capabilities for operations, digital products and business growth."
     ],
     "seo": [
-      "SEO services — OSNOVA",
+      "SEO Agency for Businesses — OSNOVA",
       "Help your business appear in search when people are already looking for your products or services."
     ],
     "ai-visibility": [
-      "AI search visibility — OSNOVA",
+      "AI Visibility Services — OSNOVA",
       "Make your company, services and expertise clearer for AI-assisted search and answers."
     ]
   },
   "seo": {
     "label": "04 / SEO",
-    "title": "Show up in search",
-    "titleAccent": "when people need you.",
+    "title": "SEO Services ",
+    "titleAccent": "for Businesses",
     "intro": "SEO helps your business appear in Google and other search engines in front of people already looking for your products or services.",
     "heroLabel": "FROM SEARCH TO CONTACT",
     "heroSteps": [
@@ -633,8 +633,8 @@ export const visibility = {
   },
   "aiVisibility": {
     "label": "05 / AI VISIBILITY",
-    "title": "Be understood",
-    "titleAccent": "when AI answers.",
+    "title": "AI Search Optimization ",
+    "titleAccent": "Services",
     "intro": "People now ask AI which company to choose and how to solve a problem. We help present your business clearly in this new search environment.",
     "heroLabel": "AI-ASSISTED SEARCH",
     "question": "Which company is the best fit for my task?",
@@ -747,12 +747,12 @@ export const visibility = {
 
 export const email = {
   "meta": [
-    "Email Deliverability — OSNOVA",
+    "Email Deliverability Services — OSNOVA",
     "Help your company emails reach customers. We find out why messages land in spam, fix settings and check the results."
   ],
   "label": "06 / EMAIL DELIVERABILITY",
-  "title": "Emails not arriving?",
-  "titleAccent": "Let’s find out why.",
+  "title": "Email Deliverability Services",
+  "titleAccent": "",
   "intro": "We diagnose delivery problems in Google Workspace / Gmail and Microsoft 365 / Outlook. We check your domain and sending configuration, agree on fixes and check the results again.",
   "scopeTitle": "Our core systems",
   "visual": {

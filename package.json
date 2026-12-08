@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "vite",
-    "build": "vite build && node scripts/prerender.mjs && node scripts/generate-sitemap.mjs",
+    "build": "vite build && node scripts/prepare-case-media.mjs && node scripts/prerender.mjs && node scripts/generate-sitemap.mjs",
     "build:netlify": "npm run build && node scripts/generate-netlify-redirects.mjs",
     "audit:cases": "node scripts/cases-audit.mjs",
     "audit:cases-navigation": "node scripts/cases-navigation-audit.mjs",
@@ -23,7 +23,7 @@
     "audit:contact-form": "node scripts/contact-form-audit.mjs",
     "audit:contact-page": "node scripts/contact-page-audit.mjs",
     "preview": "vite preview",
-    "build:nossr": "vite build && node scripts/generate-sitemap.mjs",
+    "build:nossr": "vite build && node scripts/prepare-case-media.mjs && node scripts/generate-sitemap.mjs",
     "verify:seo": "node scripts/seo-verify.mjs",
     "verify:analytics": "node scripts/analytics-verify.mjs"
   },

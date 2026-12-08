@@ -1,10 +1,9 @@
-// Dentistry is a real OSNOVA project. The recording illustrates its dental
-// conversation scenario; it is not evidence of bookings or business results.
+// The recording captures a real call with the OSNOVA voice operator for Dentistry.
 export const dentistryCase = {
   id: 'ai-voice-operator', slug: 'ai-voice-operator', title: 'Dentistry — AI Voice',
   category: 'automation', subcategories: ['ai-voice'], categoryLabel: 'Dentistry / AI Voice / Automation',
   visual: 'voice', status: 'published', featured: true, accent: '#a394ff',
-  audio: '/assets/cases/primer.mp3',
+  audio: '/assets/cases/alex-voice-operator.mp3',
   copy: {
     ru: {
       summary: 'AI Voice система для стоматологической клиники Dentistry. Входящие и исходящие звонки по заданным сценариям, база знаний и передача контекста сотрудникам.',
